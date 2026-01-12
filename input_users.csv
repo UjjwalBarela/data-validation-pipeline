@@ -1,0 +1,22 @@
+email,name,age,phone,registration_date
+john.doe@example.com,John Doe,25,123-456-7890,2024-01-15
+jane.smith@test.org,Jane Smith,30,(555) 123-4567,15/01/2024
+invalid-email,Invalid User,45,9876543210,2024-02-20
+duplicate@test.com,First Duplicate,22,555.123.4567,2024-03-10
+duplicate@test.com,Second Duplicate,28,555-123-4567,2024-03-11
+mary@example.com,Mary Johnson,17,1234567890,2024-01-20
+bob@test.com,Bob Williams,101,5551234567,2024-02-15
+alice@example.com,Alice Brown,35,,2024-03-01
+charlie@test.com,Charlie Davis,28,123,2024-01-25
+diana@example.com,Diana@Wilson,40,555-123-4567,invalid-date
+edward@test.com,Edward Lee,32,555-123-4567,2024-12-31
+frank@example.com,Frank Miller,29,555-123-4567,01/15/2024
+grace@test.com,Grace Taylor,26,555-123-4567,2024-06-15
+henry@example.com,Henry Anderson,33,555-123-4567,15/06/2024
+isabel@test.com,Isabel Thomas,27,555-123-4567,2024-04-20
+jack@example.com,Jack Jackson,31,555-123-4567,20/04/2024
+kate@test.com,kate martinez,24,555-123-4567,2024-05-10
+luke@example.com,LUKE ROBINSON,36,555-123-4567,2024-07-22
+mike@test.com,Mike@Clark,38,555-123-4567,2024-08-05
+nina@example.com,Nina Lewis,29,555-123-4567,2024-09-12
+

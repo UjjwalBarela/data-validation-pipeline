@@ -1,0 +1,14 @@
+email,name,age,phone,registration_date
+john.doe@example.com,John Doe,25,1234567890,2024-01-15
+jane.smith@test.org,Jane Smith,30,5551234567,2024-01-15
+duplicate@test.com,First Duplicate,22,5551234567,2024-03-10
+edward@test.com,Edward Lee,32,5551234567,2024-12-31
+frank@example.com,Frank Miller,29,5551234567,2024-01-15
+grace@test.com,Grace Taylor,26,5551234567,2024-06-15
+henry@example.com,Henry Anderson,33,5551234567,2024-06-15
+isabel@test.com,Isabel Thomas,27,5551234567,2024-04-20
+jack@example.com,Jack Jackson,31,5551234567,2024-04-20
+kate@test.com,Kate Martinez,24,5551234567,2024-05-10
+luke@example.com,Luke Robinson,36,5551234567,2024-07-22
+nina@example.com,Nina Lewis,29,5551234567,2024-09-12
+

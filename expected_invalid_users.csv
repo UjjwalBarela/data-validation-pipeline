@@ -1,0 +1,10 @@
+email,name,age,phone,registration_date,error
+invalid-email,Invalid User,45,9876543210,2024-02-20,Invalid email format
+duplicate@test.com,Second Duplicate,28,5551234567,2024-03-11,Duplicate email
+mary@example.com,Mary Johnson,17,1234567890,2024-01-20,Age must be between 18 and 100
+bob@test.com,Bob Williams,101,5551234567,2024-02-15,Age must be between 18 and 100
+alice@example.com,Alice Brown,35,,2024-03-01,Invalid phone number
+charlie@test.com,Charlie Davis,28,123,2024-01-25,Invalid phone number
+diana@example.com,Diana@Wilson,40,5551234567,invalid-date,Invalid date format
+mike@test.com,Mike@Clark,38,5551234567,2024-08-05,Name contains invalid characters
+
